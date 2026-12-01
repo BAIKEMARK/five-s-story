@@ -1,0 +1,9 @@
+{
+  "name": "five-s-story",
+  "version": "1.0.0",
+  "description": "Stop → Stay → Feel → Finish → Send: plan and audit X posts, long-form threads and short-video scripts so readers don't drop off.",
+  "author": { "name": "BAIKEMARK" },
+  "repository": "https://github.com/BAIKEMARK/five-s-story",
+  "license": "MIT",
+  "keywords": ["storytelling", "short-video", "copywriting", "x", "twitter", "hook", "content", "skill"]
+}

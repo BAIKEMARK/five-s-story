@@ -1,0 +1,11 @@
+{
+  "name": "five-s-story",
+  "owner": { "name": "BAIKEMARK" },
+  "plugins": [
+    {
+      "name": "five-s-story",
+      "source": "./",
+      "description": "Stop → Stay → Feel → Finish → Send: plan and audit posts and short-video scripts so readers don't drop off."
+    }
+  ]
+}
